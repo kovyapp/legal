@@ -1,9 +1,10 @@
 # PRIVACY POLICY
 
-**Last updated June 10, 2026**
+**Last updated November 30, 2026**
 
 This Privacy Notice for Kovy Inc. (doing business as Kovy), describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:
 * Download and use our mobile application (Kovy), or any other application of ours that links to this Privacy Notice,
+* Visit our website at kovyapp.com, open a page on our web app domain kovy.app (such as an invitation or email confirmation page), or visit any other website of ours that links to this Privacy Notice,
 * Use Kovy: A collaborative travel and group trip planning platform that allows users to create shared itineraries, coordinate travel plans, manage group logistics, and communicate during trips.
 * Engage with us in other related ways, including any marketing or events.
 
@@ -96,6 +97,10 @@ The information we collect includes:
 **Google API**
 Our use of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements 
 
+### Text Messages (SMS)
+
+If you opt in to text messages, we collect your mobile number and a record of your consent. If a Kovy user invites you to an event by text message, we receive your mobile number from that user. We use an invitee's number only to send that invitation and to honour opt-out requests. We keep it only as long as needed for the invitation and the event, and we keep opt-out records so we do not text that number again. We do not use invitee numbers for marketing.
+
 ---
 
 ## 2. HOW DO WE PROCESS YOUR INFORMATION?
@@ -163,6 +168,7 @@ The categories of third parties we may share personal information with are as fo
 * Data Storage Service Providers
 * Data Analytics Services
 * Artificial Intelligence (AI) and Machine Learning Models
+* Communication Service Providers: Twilio (text messages) and SendGrid (email)
 
 We also may need to share your personal information in the following situations:
 * **Business Transfers.** We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
@@ -276,9 +282,9 @@ If you are located in Switzerland, you may contact the Federal Data Protection a
 
 However, please note that this will not affect the lawfulness of the processing before its withdrawal nor, when applicable law allows, will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.
 
-**Opting out of marketing and promotional communications:** You can unsubscribe from our marketing and promotional communications at any time by clicking on the unsubscribe link in the emails that we send, replying "STOP" or "UNSUBSCRIBE" to the SMS messages that we send, or by contacting us using the details provided in the section "17. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?" below. You will then be removed from the marketing lists. However, we may still communicate with you — for example, to send you service-related messages that are necessary for the administration and use of your account, to respond to service requests, or for other non-marketing purposes.
+**Opting out of marketing and promotional communications:** You can unsubscribe from our marketing and promotional communications at any time by clicking on the unsubscribe link in the emails that we send, or by contacting us using the details provided in the section "17. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?" below. You will then be removed from the marketing lists. However, we may still communicate with you — for example, to send you service-related messages that are necessary for the administration and use of your account, to respond to service requests, or for other non-marketing purposes. Kovy does not send marketing text messages. You can stop any Kovy text messages at any time by replying STOP.
 
-No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All other use case categories exclude text messaging originator opt-in data and consent; this information will not be shared with third parties.
+No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Text messaging consent and opt-in data are not shared with any third parties, other than the service providers that deliver our messages. Information sharing to subcontractors in support services, such as customer service, is permitted. All other use case categories exclude text messaging originator opt-in data and consent; this information will not be shared with third parties.
 
 ### Account Information
 

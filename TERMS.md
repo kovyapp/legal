@@ -1,6 +1,6 @@
 # TERMS OF SERVICE
 
-**Last updated: June 9, 2026**
+**Last updated: November 30, 2026**
 
 ---
 
@@ -390,7 +390,13 @@ Visiting the Services, sending us emails, and completing online forms constitute
 ## 27. SMS TEXT MESSAGING
 
 ### Program Description
-By opting into any Kovy text messaging program or providing your mobile phone number through the Services, you express consent to receive automated text messages (SMS or MMS) delivered via short codes, toll-free numbers, or long-code networks to your mobile number. Kovy text messages may include: account alerts, security verification codes, and user-initiated group event invitations.
+You receive Kovy text messages only if (a) you opt in by selecting the optional SMS consent box when you add your mobile number in the app, or (b) a Kovy user who knows you sends you an event invitation and has confirmed that you agreed to receive it. Agreeing to receive text messages is not a condition of using Kovy. Kovy text messages may include: account alerts, security verification codes, and user-initiated group event invitations.
+
+Message frequency varies. People who are not Kovy users receive one text message per event invitation and no further messages unless they join Kovy.
+
+When you invite someone by text message, you confirm that the person has agreed to receive that invitation from you. Kovy limits how many text invitations a user can send.
+
+Links in Kovy text messages point to kovy.app, Kovy's web app domain, which is operated by Kovy Inc. Our website, these Legal Terms and our Privacy Policy are at kovyapp.com.
 
 ### Opting Out
 If at any time you wish to stop receiving SMS messages from us, simply reply to the text with "STOP." You may receive an SMS message confirming your opt out. After this, you will no longer receive SMS messages from us. If you want to join again, please sign up as you did the first time and we will start sending SMS messages to you again.
