@@ -390,7 +390,7 @@ Visiting the Services, sending us emails, and completing online forms constitute
 ## 27. SMS TEXT MESSAGING
 
 ### Program Description
-You receive Kovy text messages only if (a) you opt in by selecting the optional SMS consent box when you add your mobile number in the app, or (b) a Kovy user who knows you sends you an event invitation and has confirmed that you agreed to receive it. Agreeing to receive text messages is not a condition of using Kovy. Kovy text messages may include: security verification codes and user-initiated group event invitations.
+You receive Kovy text messages only if (a) you ask us to text you, for example by requesting a verification code, or (b) a Kovy user who knows you sends you an event invitation and has confirmed that you agreed to receive it. Agreeing to receive text messages is not a condition of using Kovy. Kovy text messages may include: security verification codes and user-initiated group event invitations.
 
 Message frequency varies. People who are not Kovy users receive one text message per event invitation and no further messages unless they join Kovy.
 
