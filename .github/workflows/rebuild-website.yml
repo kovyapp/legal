@@ -1,0 +1,40 @@
+name: Rebuild website
+
+# Starts a production build of kovyapp.com after every merge to main, so its /terms and /privacy
+# pages show the merged text. The website's build clones this repository's main itself; this
+# workflow only says "build now". Every merge starts one, with no path filter: a filter would stop
+# rebuilds without a word when a file is renamed or added.
+#
+# The deploy hook URL is the credential: anyone who has it can start a build. It is a secret of the
+# environment "website-rebuild", which GitHub gives only to jobs on main, and nothing here prints it
+# or the response. No checkout, no action and no token permission: the job runs nothing from this
+# repository. main takes changes only through a merged pull request.
+#
+# A green run means Cloudflare accepted the build, not that the build passed: after a merge, check
+# the Worker's build history. How it works, and how to rotate the URL: the website repository's
+# docs/ops/ci-cd.md, "Rebuild when the legal text changes".
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  rebuild:
+    name: rebuild
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: website-rebuild
+    steps:
+      - name: Start the website build
+        env:
+          HOOK_URL: ${{ secrets.WEBSITE_DEPLOY_HOOK_URL }}
+        run: |
+          case "$HOOK_URL" in
+            https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/?*) ;;
+            *)
+              echo "::error::The secret WEBSITE_DEPLOY_HOOK_URL of the environment website-rebuild is not set, or is not a Cloudflare deploy hook URL. Set it, then re-run this job."
+              exit 1
+              ;;
+          esac
+          curl -fsS -X POST --max-time 30 --retry 3 -o /dev/null "$HOOK_URL"
