@@ -1,0 +1,29 @@
+# gitleaks config for the Kovy legal text.
+#
+# Extends gitleaks' default ruleset (private keys, cloud credentials, tokens,
+# high-entropy generic secrets, …). This repository is public and holds no
+# secret: only the legal text, its README and its workflows. The deploy hook URL
+# of .github/workflows/rebuild-website.yml lives only in the secret
+# WEBSITE_DEPLOY_HOOK_URL of the environment website-rebuild, and must never land
+# in a file here.
+# - The deploy hook URL has no key word for the defaults to match, so the rule
+#   below catches it. The self-test in .github/workflows/secret-scan.yml proves
+#   it on every run. In a document, write a hook ID as <id>, which the rule
+#   does not match; a placeholder such as YOUR_HOOK_ID would match.
+# - The scan reads the files of the commit it checks, not the history: a URL
+#   added and removed again inside a pull request is not caught (L-007).
+#
+# No allowlist: nothing here is generated or vendored.
+title = "Kovy legal gitleaks"
+
+[extend]
+useDefault = true
+
+# The Cloudflare Workers Builds deploy hook URL: the URL is the credential, so
+# anyone who has it can start builds of kovyapp.com. The scheme is optional, so a
+# URL pasted without it is caught too.
+[[rules]]
+id = "cloudflare-workers-deploy-hook"
+description = "Cloudflare Workers Builds deploy hook URL: anyone who has it can start a build"
+regex = '''(?:https?://)?api\.cloudflare\.com/client/v4/workers/builds/deploy_hooks/[A-Za-z0-9_-]{8,}'''
+keywords = ["deploy_hooks"]
