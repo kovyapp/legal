@@ -3,8 +3,8 @@
 This repository serves as the public, transparent source of truth for Kovy's legal policies. Here, you can track every historical change, edit, and update made to our terms & privacy policy.
 
 ## Current Documents
-* [Terms of Service](TERMS.md) — Last updated: June 2026
-* [Privacy Policy](PRIVACY.md) — Last updated: June 2026
+* [Terms of Service](TERMS.md) — Last updated: December 7, 2026
+* [Privacy Policy](PRIVACY.md) — Last updated: December 7, 2026
 
 ## How to Track Changes
 To see exactly what changed between different versions of our policies:
