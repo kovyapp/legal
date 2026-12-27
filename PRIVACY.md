@@ -1,10 +1,10 @@
 # PRIVACY POLICY
 
-**Last updated December 7, 2026**
+**Last updated December 27, 2026**
 
 This Privacy Notice for Kovy Inc. (doing business as Kovy), describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:
 * Download and use our mobile application (Kovy), or any other application of ours that links to this Privacy Notice,
-* Visit our website at kovyapp.com, open a page on our web app domain kovy.app (such as an invitation or email confirmation page), or visit any other website of ours that links to this Privacy Notice,
+* Visit our website at kovyapp.com, including its invitation and email confirmation pages, or any other website of ours that links to this Privacy Notice,
 * Use Kovy: A collaborative travel and group trip planning platform that allows users to create shared itineraries, coordinate travel plans, manage group logistics, and communicate during trips.
 * Engage with us in other related ways, including any marketing or events.
 
