@@ -1,6 +1,6 @@
 # TERMS OF SERVICE
 
-**Last updated: December 7, 2026**
+**Last updated: December 27, 2026**
 
 ---
 
@@ -396,7 +396,7 @@ Message frequency varies. People who are not Kovy users receive one text message
 
 When you invite someone by text message, you confirm that the person has agreed to receive that invitation from you. Kovy limits how many text invitations a user can send.
 
-Links in Kovy text messages point to kovy.app, Kovy's web app domain, which is operated by Kovy Inc. Our website, these Legal Terms and our Privacy Policy are at kovyapp.com.
+Links in Kovy text messages point to our website, kovyapp.com, where these Legal Terms and our Privacy Policy are also published.
 
 ### Opting Out
 If at any time you wish to stop receiving SMS messages from us, simply reply to the text with "STOP." You may receive an SMS message confirming your opt out. After this, you will no longer receive SMS messages from us. If you reply STOP, we will not send you any further text messages, even if another Kovy user invites you later. You can still join events through the Kovy app.
