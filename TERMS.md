@@ -399,7 +399,7 @@ When you invite someone by text message, you confirm that the person has agreed 
 Links in Kovy text messages point to our website, kovyapp.com, where these Legal Terms and our Privacy Policy are also published.
 
 ### Opting Out
-If at any time you wish to stop receiving SMS messages from us, simply reply to the text with "STOP." You may receive an SMS message confirming your opt out. After this, you will no longer receive SMS messages from us. If you reply STOP, we will not send you any further invitation text messages, even if another Kovy user invites you later. Verification codes are sent only when you request one. You can still join events through the Kovy app.
+If at any time you wish to stop receiving SMS messages from us, simply reply to the text with "STOP." You may receive an SMS message confirming your opt out. After this, you will no longer receive invitation text messages from us. If you reply STOP, we will not send you any further invitation text messages, even if another Kovy user invites you later. Verification codes are sent only when you request one. You can still join events through the Kovy app.
 
 ### Message and Data Rates
 Please be aware that message and data rates may apply to any SMS messages sent or received. The rates are determined by your carrier and the specifics of your mobile plan. Carriers are not liable for delayed or undelivered messages. If you have any questions about your text plan or data plan, contact your wireless provider.
