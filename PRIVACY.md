@@ -1,6 +1,6 @@
 # PRIVACY POLICY
 
-**Last updated December 27, 2026**
+**Last updated December 29, 2026**
 
 This Privacy Notice for Kovy Inc. (doing business as Kovy), describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:
 * Download and use our mobile application (Kovy), or any other application of ours that links to this Privacy Notice,
@@ -99,7 +99,7 @@ Our use of information received from Google APIs will adhere to Google API Servi
 
 ### Text Messages (SMS)
 
-If you sign in with your phone number, we collect that number and send you a verification code by text message. If a Kovy user invites you to an event by text message, we receive your mobile number from that user. We use an invitee's number only to send that invitation and to honour opt-out requests. We keep it only as long as needed for the invitation and the event, and we keep opt-out records so we do not text that number again. We do not use invitee numbers for marketing.
+If you sign in with your phone number, we collect that number and send you a verification code by text message. If a Kovy user invites you to an event by text message, we receive your mobile number from that user. We use an invitee's number only to send that invitation and to honour opt-out requests. We keep it only as long as needed for the invitation and the event. If you reply STOP, Twilio, our text message provider, keeps the opt-out record so that you do not receive further invitation texts from us. We do not use invitee numbers for marketing.
 
 ---
 
